@@ -1,0 +1,37 @@
+# **ImGui Addons Branch**
+
+### What is ImGui Addons ?
+It's a collection of "extra imgui widgets" together with an automatic way of "binding" ImGui to a specific openGL library (**glfw**, **SDL2**, **glut** and **WinAPI**), so that a single cpp "main" file can be used for all of them.
+
+It supports openGL only (==> _DIRECTX IS NOT SUPPORTED_ <==).
+
+ImGui Addons **does NOT modify** the original ImGui library **in any way** (i.e. imgui.cpp, imgui_draw.cpp and imgui_demo.cpp are untouched); it just adds:
+*  the "addons" subfolder.
+*  the two files "imgui_user.h" and "imgui_user.inl" (in the base ImGui folder).
+*  (optional) the "examples/addons_examples" subfolder.
+
+Currently the extra imgui widgets that are available are:
+*  _imguistyleserializer_: 	to load and save ImGuiStyle from/to file.
+*  _imguifilesystem_:			this addon provides: chooseFileDialog, chooseFolderDialog, saveFileDialog
+							together with plenty of handy methods to perform file system operations and
+							an experimental support for browsing inside zip files (through an additional definition).
+*  _imguidatechooser_:		a combobox-like datechooser.
+*  _imguilistview_:			a list view widget with a lot of optional features (setting its height, row sorting through column header clicking, cell editing).
+*  _imguitoolbar_:			a very flexible imagebutton-bar that can be used inside ImGui Windows (with dynamic layout) and outside (docked at the sides of the screen).
+*  _imguipanelmanager_:		a mini dock panel layout. Basically it uses imguitoolbar and optionally assigns an ImGui Window to some buttons. Please see main2.cpp for an extensive example on how to use it.
+*  _imguivariouscontrols_:	a series of minor widgets, such as:
+							*  _ProgressBar_.
+							*  _PopupMenuSimple_	(a fast, single column, scrollable, popup menu).
+							*  _PopupMenu_ (a single column menu with image entries).
+							*  _ColorChooser_ (based on the code from: [https://github.com/benoitjacquier/imgui](https://github.com/benoitjacquier/imgui))
+*  _imguinodegrapheditor_:	W.I.P. (based on the code posted by Omar, the creator of ImGui)
+
+And in addition:
+*  _imguistring_:				a string class based on ImVector<char>. It does not support iterators, but has many methods that std::string has: thus it can be used to replace std::string in many algorithms.
+*  _imguihelper_:				currently it just has: OpenWithDefaultApplication(...) that should work with urls, folders and files.
+
+Tip: every single imgui "widget" addon listed above can be excluded by defining at the project level something like: NO_IMGUIFILESYSTEM, etc (and the first demo, main.cpp, should always compile).
+
+**## Further info**
+### Further info about the ImGui Addons Branch, together with two demos (that are additionally available precompiled to html), can be found in the ImGui Addons Branch repository (see _examples/addons_examples/README_FIRST.txt_)
+
