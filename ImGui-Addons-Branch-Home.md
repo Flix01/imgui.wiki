@@ -45,3 +45,7 @@ Further info about the ImGui Addons Branch, together with two demos (that are ad
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguipanelmanager-nq8.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguinodegrapheditor-nq8.png]]
 
+
+## **Live demos**
+[Demo1](http://htmlpreview.github.com/?https://github.com/Flix01/imgui/blob/2015-10-Addons/examples/addons_examples/html/main.html)
+[Demo2]( http://htmlpreview.github.com/?https://github.com/Flix01/imgui/blob/2015-10-Addons/examples/addons_examples/html/main2.html)
