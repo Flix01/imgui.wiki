@@ -47,5 +47,6 @@ Further info about the ImGui Addons Branch, together with two demos (that are ad
 
 
 ## **Live demos**
-[Demo1](http://htmlpreview.github.com/?https://github.com/Flix01/imgui/blob/2015-10-Addons/examples/addons_examples/html/main.html)
-[Demo2]( http://htmlpreview.github.com/?https://github.com/Flix01/imgui/blob/2015-10-Addons/examples/addons_examples/html/main2.html)
+[Demo1](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main.html)    (with most of the addon widgets described above).
+
+[Demo2](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main2.html)    (proof-of-the-concept test demo of imguipanelmanage, with a custom font and frame rate clamped at 20 FPS).
