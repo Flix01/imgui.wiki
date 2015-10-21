@@ -19,11 +19,7 @@ Currently the extra imgui widgets that are available are:
 *  _imguilistview_:			a list view widget with a lot of optional features (setting its height, row sorting through column header clicking, cell editing).
 *  _imguitoolbar_:			a very flexible imagebutton-bar that can be used inside ImGui Windows (with dynamic layout) and outside (docked at the sides of the screen).
 *  _imguipanelmanager_:		a mini dock panel layout. Basically it uses imguitoolbar and optionally assigns an ImGui Window to some buttons. Please see main2.cpp for an extensive example on how to use it.
-*  _imguivariouscontrols_:	a series of minor widgets, such as:
-							*  _ProgressBar_.
-							*  _PopupMenuSimple_	(a fast, single column, scrollable, popup menu).
-							*  _PopupMenu_ (a single column menu with image entries).
-							*  _ColorChooser_ (based on the code from: [https://github.com/benoitjacquier/imgui](https://github.com/benoitjacquier/imgui))
+*  _imguivariouscontrols_: a series of minor widgets, such as: _ProgressBar_, _PopupMenuSimple_ (a fast, single column, scrollable, popup menu), _PopupMenu_ (a single column menu with image entries), _ColorChooser_ (based on the code from: [https://github.com/benoitjacquier/imgui](https://github.com/benoitjacquier/imgui)).
 *  _imguinodegrapheditor_:	W.I.P. (based on the code posted by Omar, the creator of ImGui)
 
 And in addition:
