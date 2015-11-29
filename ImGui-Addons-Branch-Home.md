@@ -5,7 +5,7 @@ It's a collection of "extra imgui widgets" together with an automatic way of "bi
 
 It supports openGL only (==> _DIRECTX IS NOT SUPPORTED_ <==).
 
-ImGui Addons **does NOT modify** the original ImGui library **in any way** (i.e. imgui.cpp, imgui_draw.cpp and imgui_demo.cpp are untouched); it just adds:
+"ImGui Addons" **does NOT modify** the original ImGui library **in any way** (i.e. imgui.cpp, imgui_draw.cpp and imgui_demo.cpp are untouched); it just adds:
 *  the "addons" subfolder.
 *  the two files "imgui_user.h" and "imgui_user.inl" (in the base ImGui folder).
 *  (optional) the "examples/addons_examples" subfolder.
