@@ -19,6 +19,7 @@ Currently the extra imgui widgets that are available are:
 *  _imguilistview_:			a list view widget with a lot of optional features (setting its height, row sorting through column header clicking, cell editing).
 *  _imguitoolbar_:			a very flexible imagebutton-bar that can be used inside ImGui Windows (with dynamic layout) and outside (docked at the sides of the screen).
 *  _imguipanelmanager_:		a mini dock panel layout. Basically it uses imguitoolbar and optionally assigns an ImGui Window to some buttons. Please see main2.cpp for an extensive example on how to use it.
+*  _imguitabwindow_:		a self-partitioning ImGui::Window with TabLabels that can be dragged around. It's used in the central window of main2.cpp .
 *  _imguivariouscontrols_: a series of minor widgets, such as: _ProgressBar_, _PopupMenuSimple_ (a fast, single column, scrollable, popup menu), _PopupMenu_ (a single column menu with image entries), _ColorChooser_ and _ColorCombo_ (based on the code from: [https://github.com/benoitjacquier/imgui](https://github.com/benoitjacquier/imgui)), _InputTextMultilineWithHorizontalScrolling_ (based on the code by Roflraging, https://github.com/ocornut/imgui/issues/383). 
 *  _imguinodegrapheditor_:	Based on the code posted by Omar, the creator of ImGui.  It's still under developmement, but it should be already usable.
 
@@ -45,6 +46,7 @@ Further info about the ImGui Addons Branch, together with two demos (that are ad
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguivariouscontrols_simplepopupmenu-nq8.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguivariouscontrols_colorcombo.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguivariouscontrols_progressbar-nq8.png]]
+[[https://cloud.githubusercontent.com/assets/9608982/12078864/a7543e00-b222-11e5-9036-cffe0623c634.gif]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguipanelmanager-nq8.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguinodegrapheditor-nq8.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguicodeeditor-nq8.png]]
@@ -52,6 +54,6 @@ Further info about the ImGui Addons Branch, together with two demos (that are ad
 ## **Live demos**
 [Demo1](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main.html)    (with most of the addon widgets described above).
 
-[Demo2](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main2.html)    (proof-of-the-concept test demo of imguipanelmanager, with a custom font and frame rate clamped at 20 FPS).
+[Demo2](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main2.html)    (proof-of-the-concept test demo of imguipanelmanager, with a custom font).
 
 [Demo3](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main3.html)    (development playground for the imguicodeeditor control [WIP: UNUSABLE!]).
