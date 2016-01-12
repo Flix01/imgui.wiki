@@ -3,6 +3,8 @@
 ### What is ImGui Addons ?
 It's a collection of "extra imgui widgets" together with an automatic way of "binding" ImGui to a specific openGL library (**glfw**, **SDL2**, **glut** and **WinAPI**), so that a single cpp "main" file can be used for all of them.
 
+It's hosted here: https://github.com/Flix01/imgui/tree/2015-10-Addons.
+
 It supports openGL only (==> _DIRECTX IS NOT SUPPORTED_ <==).
 
 "ImGui Addons" **does NOT modify** the original ImGui library **in any way** (i.e. imgui.cpp, imgui_draw.cpp and imgui_demo.cpp are untouched); it just adds:
@@ -46,8 +48,9 @@ Further info about the ImGui Addons Branch, together with two demos (that are ad
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguivariouscontrols_simplepopupmenu-nq8.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguivariouscontrols_colorcombo.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguivariouscontrols_progressbar-nq8.png]]
-[[https://cloud.githubusercontent.com/assets/9608982/12078864/a7543e00-b222-11e5-9036-cffe0623c634.gif]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguipanelmanager-nq8.png]]
+
+[[https://cloud.githubusercontent.com/assets/9608982/12275551/d531cb3a-b970-11e5-8162-293bad3e4560.gif]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguinodegrapheditor-nq8.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguicodeeditor-nq8.png]]
 
