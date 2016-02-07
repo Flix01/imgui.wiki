@@ -1,11 +1,9 @@
 # **ImGui Addons Branch**
 
-### What is ImGui Addons ?
-It's a collection of "extra imgui widgets" together with an automatic way of "binding" ImGui to a specific openGL library (**glfw**, **SDL2**, **glut** and **WinAPI**), so that a single cpp "main" file can be used for all of them.
+### What is "ImGui Addons" ?
+It's a collection of "extra imgui widgets" together with an automatic way of "binding" ImGui to a specific openGL library (**glfw**, **SDL2**, **glut** and **WinAPI**), or to the **Direct3D9** library, so that a single cpp "main" file can be used for all of them.
 
 It's hosted here: https://github.com/Flix01/imgui/tree/2015-10-Addons.
-
-It supports openGL only (==> _DIRECTX IS NOT SUPPORTED_ <==).
 
 "ImGui Addons" **does NOT modify** the original ImGui library **in any way** (i.e. imgui.cpp, imgui_draw.cpp and imgui_demo.cpp are untouched); it just adds:
 *  the "addons" subfolder.
@@ -22,8 +20,8 @@ Currently the extra imgui widgets that are available are:
 *  _imguitoolbar_:			a very flexible imagebutton-bar that can be used inside ImGui Windows (with dynamic layout) and outside (docked at the sides of the screen).
 *  _imguipanelmanager_:		a mini dock panel layout. Basically it uses imguitoolbar and optionally assigns an ImGui Window to some buttons. Please see main2.cpp for an extensive example on how to use it.
 *  _imguitabwindow_:		a self-partitioning ImGui::Window with TabLabels that can be dragged around. It's used in the central window of main2.cpp .
-*  _imguivariouscontrols_: a series of minor widgets, such as: _ProgressBar_, _PopupMenuSimple_ (a fast, single column, scrollable, popup menu), _PopupMenu_ (a single column menu with image entries), _ColorChooser_ and _ColorCombo_ (based on the code from: [https://github.com/benoitjacquier/imgui](https://github.com/benoitjacquier/imgui)), _InputTextMultilineWithHorizontalScrolling_ (based on the code by Roflraging, https://github.com/ocornut/imgui/issues/383). 
-*  _imguinodegrapheditor_:	Based on the code posted by Omar, the creator of ImGui.  It's still under developmement, but it should be already usable.
+*  _imguivariouscontrols_: a series of minor widgets, such as: _ProgressBar_, _PopupMenuSimple_ (a fast, single column, scrollable, popup menu), _PopupMenu_ (a single column menu with image entries), _ColorChooser_ and _ColorCombo_ (based on the code from: [https://github.com/benoitjacquier/imgui](https://github.com/benoitjacquier/imgui)), _InputTextMultilineWithHorizontalScrolling_ (based on the code by Roflraging, https://github.com/ocornut/imgui/issues/383), _ImageButtonWithText_ and _ImageWithZoomAndPan_, the _ImageAnimation_ struct (that can be used to display animated images or animated buttons from frames in a texture or from a .gif image).
+*  _imguinodegrapheditor_:	Based on the code posted by Omar, the creator of ImGui.
 
 And in addition:
 *  _imguistring_:				This file contains some classes that can be used to replace some STL classes, such as ImString and ImVectorEx<...> (but they do not support iterators).
