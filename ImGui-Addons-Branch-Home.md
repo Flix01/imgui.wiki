@@ -1,9 +1,11 @@
 # **ImGui Addons Branch**
 
 ### What is "ImGui Addons" ?
-It's a collection of "extra imgui widgets" together with an automatic way of "binding" ImGui to a specific openGL library (**glfw**, **SDL2**, **glut** and **WinAPI**), or to the **Direct3D9** library, so that a single cpp "main" file can be used for all of them.
+It's a fork of **"Dear ImGui"** (the original repository is hosted here: https://github.com/ocornut/imgui).
 
-It's hosted here: https://github.com/Flix01/imgui/tree/2015-10-Addons.
+It's a collection of "extra imgui widgets" together with an automatic way of "binding" ImGui to a specific openGL library (**glfw**, **SDL2**, **glut** and **WinAPI**), or to the **Direct3D9** library, so that a single "main.cpp" file can be used for all of them.
+
+**"ImGui Addons Branch"** is hosted here: https://github.com/Flix01/imgui/tree/2015-10-Addons.
 
 "ImGui Addons" **does NOT modify** the original ImGui library **in any way** (i.e. imgui.cpp, imgui_draw.cpp and imgui_demo.cpp are untouched); it just adds:
 *  the "addons" subfolder.
@@ -30,6 +32,8 @@ And in addition:
 
 
 Tip: every single imgui "widget" addon listed above can be excluded by defining at the project level something like: NO_IMGUIFILESYSTEM, etc (and the first demo, main.cpp, should always compile).
+
+And further more there's a new kind of imgui addons, called "yes addons", that must be explicitly enabled using a definition (e.g. YES_IMGUISDF). Currently they are: _imguipdfviewer_, _imguidock_ and _imguisdf_.
 
 ## **Further info**
 Further info about the ImGui Addons Branch, together with two demos (that are additionally available precompiled to html), can be found in the ImGui Addons Branch repository (see _examples/addons_examples/README_FIRST.txt_)
