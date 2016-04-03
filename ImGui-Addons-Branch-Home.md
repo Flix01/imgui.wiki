@@ -33,7 +33,7 @@ And in addition:
 
 Tip: every single imgui "widget" addon listed above can be excluded by defining at the project level something like: NO_IMGUIFILESYSTEM, etc (and the first demo, main.cpp, should always compile).
 
-And further more there's a new kind of imgui addons, called "yes addons", that must be explicitly enabled using a definition (e.g. YES_IMGUISDF). Currently they are: _imguipdfviewer_, _imguidock_ and _imguisdf_.
+And furthermore there's a new kind of imgui addons, called "yes addons", that must be explicitly enabled using a definition (e.g. YES_IMGUISDF). Currently they are: _imguipdfviewer_, _imguidock_ and _imguisdf_.
 
 ## **Further info**
 Further info about the ImGui Addons Branch, together with two demos (that are additionally available precompiled to html), can be found in the ImGui Addons Branch repository (see _examples/addons_examples/README_FIRST.txt_)
