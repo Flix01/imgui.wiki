@@ -55,6 +55,8 @@ Further info about the ImGui Addons Branch, together with two demos (that are ad
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguitreeview.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguiimagebutton.gif]]
 
+[[https://cloud.githubusercontent.com/assets/9608982/12176390/92ee534a-b567-11e5-8c0e-9257fe177864.png]]
+
 [[https://cloud.githubusercontent.com/assets/9608982/12275551/d531cb3a-b970-11e5-8162-293bad3e4560.gif]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguinodegrapheditor-nq8.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguicodeeditor-nq8.png]]
