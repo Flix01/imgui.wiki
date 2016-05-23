@@ -21,7 +21,7 @@ Currently the extra imgui widgets that are available are:
 *  _imguilistview_:			a list view widget with a lot of optional features (setting its height, row sorting through column header clicking, cell editing).
 *  _imguitoolbar_:			a very flexible imagebutton-bar that can be used inside ImGui Windows (with dynamic layout) and outside (docked at the sides of the screen).
 *  _imguipanelmanager_:		a mini dock panel layout. Basically it uses imguitoolbar and optionally assigns an ImGui Window to some buttons. Please see main2.cpp for an extensive example on how to use it.
-*  _imguitabwindow_:		a self-partitioning ImGui::Window with TabLabels that can be dragged around. It's used in the central window of main2.cpp .
+*  _imguitabwindow_:		contains ImGui::TabWindow, a self-partitioning ImGui::Window with TabLabels that can be dragged around (it's used in the central window of main2.cpp) and ImGui::TabLabels(...) that can be used as a general tab control in common windows.
 *  _imguivariouscontrols_: a series of minor widgets, such as: _ProgressBar_, _PopupMenuSimple_ (a fast, single column, scrollable, popup menu), _PopupMenu_ (a single column menu with image entries), _ColorChooser_ and _ColorCombo_ (based on the code from: [https://github.com/benoitjacquier/imgui](https://github.com/benoitjacquier/imgui)), _InputTextMultilineWithHorizontalScrolling_ (based on the code by Roflraging, https://github.com/ocornut/imgui/issues/383), _ImageButtonWithText_ and _ImageWithZoomAndPan_, the _ImageAnimation_ struct (that can be used to display animated images or animated buttons from frames in a texture or from a .gif image), _TreeView_ (a generic tree control).
 *  _imguinodegrapheditor_:	Based on the code posted by Omar, the creator of ImGui.
 
