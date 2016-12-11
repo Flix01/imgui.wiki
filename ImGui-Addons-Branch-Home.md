@@ -37,7 +37,7 @@ Tip: every single imgui "widget" addon listed above can be excluded by defining 
 And furthermore there's a new kind of imgui addons, called "yes addons", that must be explicitly enabled using a definition (e.g. YES_IMGUISDF). Currently they are: _imguipdfviewer_, _imguisdf_, _imguisoloud_, _imguitinyfiledialogs_, _imguisqlite3_, _imguifreetype_ and _imguiminigames_.
 
 ## **Further info**
-Further info about the ImGui Addons Branch, together with two demos (that are additionally available precompiled to html), can be found in the ImGui Addons Branch repository (see _examples/addons_examples/README_FIRST.txt_)
+Further info about the ImGui Addons Branch, together with two demos (that are additionally available precompiled to html), can be found in the ImGui Addons Branch repository (see:  [examples/addons_examples/README_FIRST.txt](https://github.com/Flix01/imgui/tree/2015-10-Addons/examples/addons_examples/README_FIRST.txt)).
 
 ## **Screenshots**
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguifilesystem-nq8.png]]
