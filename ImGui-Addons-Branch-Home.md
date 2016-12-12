@@ -39,6 +39,13 @@ And furthermore there's a new kind of imgui addons, called "yes addons", that mu
 ## **Further info**
 Further info about the ImGui Addons Branch, together with two demos (that are additionally available precompiled to html), can be found in the ImGui Addons Branch repository (see:  [examples/addons_examples/README_FIRST.txt](https://github.com/Flix01/imgui/tree/2015-10-Addons/examples/addons_examples/README_FIRST.txt)).
 
+## **Live demos**
+[Demo1](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main.html)    (with most of the addon widgets described above).
+
+[Demo2](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main2.html)    (proof-of-the-concept test demo of imguipanelmanager, with a custom font).
+
+[Demo3](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main3.html)    (development playground for the imguicodeeditor control [WIP: UNUSABLE!]).
+
 ## **Screenshots**
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguifilesystem-nq8.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguistyleserializer-nq8.png]]
@@ -58,12 +65,9 @@ Further info about the ImGui Addons Branch, together with two demos (that are ad
 
 [[https://cloud.githubusercontent.com/assets/9608982/17659257/abd31a04-62d1-11e6-9d1b-e6b344253418.gif]]
 [[https://cloud.githubusercontent.com/assets/9608982/12275551/d531cb3a-b970-11e5-8162-293bad3e4560.gif]]
+[[https://cloud.githubusercontent.com/assets/9608982/20539504/8810c7c0-b0f5-11e6-8048-e3d77c617846.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguinodegrapheditor-nq8.png]]
+[[https://cloud.githubusercontent.com/assets/9608982/19840157/a3d0aa96-9ef0-11e6-94f1-e6f26a162cdb.gif]]
+[[https://cloud.githubusercontent.com/assets/9608982/17868946/50223cb8-68b1-11e6-905f-d6c893767d14.png]]
+[[https://cloud.githubusercontent.com/assets/9608982/20314669/3fd1c274-ab5b-11e6-9156-a519fbf4714f.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguicodeeditor-nq8.png]]
-
-## **Live demos**
-[Demo1](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main.html)    (with most of the addon widgets described above).
-
-[Demo2](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main2.html)    (proof-of-the-concept test demo of imguipanelmanager, with a custom font).
-
-[Demo3](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main3.html)    (development playground for the imguicodeeditor control [WIP: UNUSABLE!]).
