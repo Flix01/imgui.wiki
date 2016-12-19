@@ -65,9 +65,14 @@ Further info about the ImGui Addons Branch, together with two demos (that are ad
 
 [[https://cloud.githubusercontent.com/assets/9608982/17659257/abd31a04-62d1-11e6-9d1b-e6b344253418.gif]]
 [[https://cloud.githubusercontent.com/assets/9608982/12275551/d531cb3a-b970-11e5-8162-293bad3e4560.gif]]
+
 [[https://cloud.githubusercontent.com/assets/9608982/20539504/8810c7c0-b0f5-11e6-8048-e3d77c617846.png]]
-[[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguinodegrapheditor-nq8.png]]
 [[https://cloud.githubusercontent.com/assets/9608982/19840157/a3d0aa96-9ef0-11e6-94f1-e6f26a162cdb.gif]]
+
+[[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguinodegrapheditor-nq8.png]]
+
+[[https://cloud.githubusercontent.com/assets/9608982/17248681/4eb9b900-559c-11e6-85ae-4998ed56cd94.png]]
 [[https://cloud.githubusercontent.com/assets/9608982/17868946/50223cb8-68b1-11e6-905f-d6c893767d14.png]]
+
 [[https://cloud.githubusercontent.com/assets/9608982/20314669/3fd1c274-ab5b-11e6-9156-a519fbf4714f.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguicodeeditor-nq8.png]]
