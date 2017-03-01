@@ -34,7 +34,7 @@ And in addition:
 
 Tip: every single imgui "widget" addon listed above can be excluded by defining at the project level something like: NO_IMGUIFILESYSTEM, etc (and the first demo, main.cpp, should always compile).
 
-And furthermore there's a new kind of imgui addons, called "yes addons", that must be explicitly enabled using a definition (e.g. YES_IMGUISDF). Currently they are: _imguipdfviewer_, _imguisdf_, _imguisoloud_, _imguitinyfiledialogs_, _imguisqlite3_, _imguifreetype_ and _imguiminigames_.
+And furthermore there's a new kind of imgui addons, called "yes addons", that must be explicitly enabled using a definition (e.g. YES_IMGUISDF). Currently they are: _imguipdfviewer_, _imguisdf_, _imguisoloud_, _imguitinyfiledialogs_, _imguisqlite3_, _imguifreetype_, _imguiminigames_ and _imguiimageeditor_.
 
 ## **Further info**
 Further info about the ImGui Addons Branch, together with two demos (that are additionally available precompiled to html), can be found in the ImGui Addons Branch repository (see:  [examples/addons_examples/README_FIRST.txt](https://github.com/Flix01/imgui/tree/2015-10-Addons/examples/addons_examples/README_FIRST.txt)).
@@ -73,6 +73,8 @@ Further info about the ImGui Addons Branch, together with two demos (that are ad
 
 [[https://cloud.githubusercontent.com/assets/9608982/17248681/4eb9b900-559c-11e6-85ae-4998ed56cd94.png]]
 [[https://cloud.githubusercontent.com/assets/9608982/17868946/50223cb8-68b1-11e6-905f-d6c893767d14.png]]
+
+[[https://cloud.githubusercontent.com/assets/9608982/23470610/2398cd06-fea7-11e6-84d0-47987748bc3e.png]]
 
 [[https://cloud.githubusercontent.com/assets/9608982/20314669/3fd1c274-ab5b-11e6-9156-a519fbf4714f.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguicodeeditor-nq8.png]]
