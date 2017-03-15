@@ -74,6 +74,7 @@ Further info about the ImGui Addons Branch, together with two demos (that are ad
 [[https://cloud.githubusercontent.com/assets/9608982/17248681/4eb9b900-559c-11e6-85ae-4998ed56cd94.png]]
 [[https://cloud.githubusercontent.com/assets/9608982/17868946/50223cb8-68b1-11e6-905f-d6c893767d14.png]]
 
+![imguiimageeditor](https://cloud.githubusercontent.com/assets/9608982/23823420/7354bf54-0662-11e7-9294-af21baed9e3a.gif)
 [[https://cloud.githubusercontent.com/assets/9608982/23470610/2398cd06-fea7-11e6-84d0-47987748bc3e.png]]
 
 [[https://cloud.githubusercontent.com/assets/9608982/20314669/3fd1c274-ab5b-11e6-9156-a519fbf4714f.png]]
