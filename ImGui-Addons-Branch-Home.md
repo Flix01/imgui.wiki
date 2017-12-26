@@ -23,13 +23,13 @@ Currently the extra imgui widgets that are available are:
 *  _imguipanelmanager_:		a mini dock panel layout. Basically it uses imguitoolbar and optionally assigns an ImGui Window to some buttons. Please see main2.cpp for an extensive example on how to use it.
 *  _imguitabwindow_:		contains ImGui::TabWindow, a self-partitioning ImGui::Window with TabLabels that can be dragged around (it's used in the central window of main2.cpp) and ImGui::TabLabels(...) that can be used as a general tab control in common windows.
 * _imguidock_:                  Lumix Engine's docking system [from: https://github.com/nem0/LumixEngine/blob/master/src/editor/imgui/imgui_dock.h].
-*  _imguivariouscontrols_: a series of minor widgets, such as: _ProgressBar_, _PopupMenuSimple_ (a fast, single column, scrollable, popup menu), _PopupMenu_ (a single column menu with image entries), _ColorChooser_ and _ColorCombo_ (based on the code from: [https://github.com/benoitjacquier/imgui](https://github.com/benoitjacquier/imgui)), _InputTextMultilineWithHorizontalScrolling_ (based on the code by Roflraging, https://github.com/ocornut/imgui/issues/383), _ImageButtonWithText_ and _ImageWithZoomAndPan_, the _ImageAnimation_ struct (that can be used to display animated images or animated buttons from frames in a texture or from a .gif image), _TreeView_ (a generic tree control).
+*  _imguivariouscontrols_: a series of minor widgets, such as: _ProgressBar_, _PopupMenuSimple_ (a fast, single column, scrollable, popup menu), _PopupMenu_ (a single column menu with image entries), _ColorChooser_ and _ColorCombo_ (based on the code from: [https://github.com/benoitjacquier/imgui](https://github.com/benoitjacquier/imgui)), _InputTextMultilineWithHorizontalScrolling_ (based on the code by Roflraging, https://github.com/ocornut/imgui/issues/383), _ImageButtonWithText_ and _ImageWithZoomAndPan_, the _ImageAnimation_ struct (that can be used to display animated images or animated buttons from frames in a texture or from a .gif image), _TreeView_ (a generic tree control), and many others.
 *  _imguinodegrapheditor_:	Based on the code posted by Omar, the creator of ImGui.
 
 And in addition:
 *  _imguistring_:				This file contains some classes that can be used to replace some STL classes, such as ImString and ImVectorEx<...> (but they do not support iterators).
 *  _imguihelper_:				Currently it contains: OpenWithDefaultApplication(...), that should work with urls, folders and files, two serialization helper classes (mainly for internal usage, to provide serialization support to other addons) in a dedicated ImGuiHelper namespace and two optional Gz decompression helper methods (that require the zlib library) that can be used to load .ttf.gz fonts.
-*  _imguicodeeditor_:				WIP (UNUSABLE NOW): this is an attempt to develop a code editor using ImGui only (without direct STL support). However, developing such a control is a huge challange, and I'm not sure when and if it will eventually be functional.
+*  _imguicodeeditor_:				WIP (UNUSABLE NOW): this is an attempt to develop a code editor using ImGui only (without direct STL support). However, developing such a control is a huge challange, and I'm not sure when and if it will eventually be functional. However an experimental cut-down version of this editor is available in the form of the function: ImGui::InputTextWithSyntaxHighlighting(...).
 
 
 Tip: every single imgui "widget" addon listed above can be excluded by defining at the project level something like: NO_IMGUIFILESYSTEM, etc (and the first demo, main.cpp, should always compile).
@@ -42,7 +42,7 @@ Further info about the ImGui Addons Branch, together with two demos (that are ad
 ## **Live demos**
 [Demo1](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main.html)    (with most of the addon widgets described above).
 
-[Demo2](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main2.html)    (proof-of-the-concept test demo of imguipanelmanager, with a custom font).
+[Demo2](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main2.html)    (test demo of imguipanelmanager and imguitabwindow, with a custom font).
 
 [Demo3](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main3.html)    (development playground for the imguicodeeditor control [WIP: UNUSABLE!]).
 
@@ -75,6 +75,7 @@ Further info about the ImGui Addons Branch, together with two demos (that are ad
 [[https://cloud.githubusercontent.com/assets/9608982/17868946/50223cb8-68b1-11e6-905f-d6c893767d14.png]]
 
 ![imguiimageeditor](https://cloud.githubusercontent.com/assets/9608982/23823420/7354bf54-0662-11e7-9294-af21baed9e3a.gif)
+[[https://github.com/Flix01/imgui/wiki/addons_branch_images/main2.png]]
 
 [[https://cloud.githubusercontent.com/assets/9608982/20314669/3fd1c274-ab5b-11e6-9156-a519fbf4714f.png]]
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguicodeeditor-nq8.png]]
