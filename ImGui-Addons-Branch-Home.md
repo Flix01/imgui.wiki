@@ -5,7 +5,7 @@ It's a fork of **"Dear ImGui"** (the original repository is hosted here: https:/
 
 It's a collection of "extra imgui widgets" together with an automatic way of "binding" ImGui to a specific openGL library (**glfw**, **SDL2**, **glut** and **WinAPI**), or to the **Direct3D9** library, so that a single "main.cpp" file can be used for all of them.
 
-**"ImGui Addons Branch"** is hosted here: https://github.com/Flix01/imgui/tree/2015-10-Addons.
+**"ImGui Addons Branch"** is hosted here: https://github.com/Flix01/imgui.
 
 "ImGui Addons" **does NOT modify** the original ImGui library **in any way** (i.e. imgui.cpp, imgui_draw.cpp and imgui_demo.cpp are untouched); it just adds:
 *  the "addons" subfolder.
@@ -37,14 +37,14 @@ Tip: every single imgui "widget" addon listed above can be excluded by defining 
 And furthermore there's a new kind of imgui addons, called "yes addons", that must be explicitly enabled using a definition (e.g. YES_IMGUISDF). Currently they are: _imguipdfviewer_, _imguisdf_, _imguisoloud_, _imguitinyfiledialogs_, _imguisqlite3_, _imguifreetype_, _imguiminigames_ and _imguiimageeditor_.
 
 ## **Further info**
-Further info about the ImGui Addons Branch, together with two demos (that are additionally available precompiled to html), can be found in the ImGui Addons Branch repository (see:  [examples/addons_examples/README_FIRST.txt](https://github.com/Flix01/imgui/tree/2015-10-Addons/examples/addons_examples/README_FIRST.txt)).
+Further info about the ImGui Addons Branch, together with two demos (that are additionally available precompiled to html), can be found in the ImGui Addons Branch repository (see:  [examples/addons_examples/README_FIRST.txt](https://github.com/Flix01/imgui/tree/imgui_with_addons/examples/addons_examples/README_FIRST.txt)).
 
 ## **Live demos**
-[Demo1](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main.html)    (with most of the addon widgets described above).
+[Demo1](https://rawgit.com/Flix01/imgui/imgui_with_addons/examples/addons_examples/html/main.html)    (with most of the addon widgets described above).
 
-[Demo2](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main2.html)    (test demo of imguipanelmanager and imguitabwindow, with a custom font).
+[Demo2](https://rawgit.com/Flix01/imgui/imgui_with_addons/examples/addons_examples/html/main2.html)    (test demo of imguipanelmanager and imguitabwindow, with a custom font).
 
-[Demo3](https://rawgit.com/Flix01/imgui/2015-10-Addons/examples/addons_examples/html/main3.html)    (development playground for the imguicodeeditor control [WIP: UNUSABLE!]).
+[Demo3](https://rawgit.com/Flix01/imgui/imgui_with_addons/examples/addons_examples/html/main3.html)    (development playground for the imguicodeeditor control [WIP: UNUSABLE!]).
 
 ## **Screenshots**
 [[https://github.com/Flix01/imgui/wiki/addons_branch_images/imguifilesystem-nq8.png]]
